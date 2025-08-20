@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Page Updater",
+  "version": "1.0.0",
+  "description": "Automatically updates page content by replacing specific text and URLs on targeted websites",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "*://2763pages.on.websim.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://2763pages.on.websim.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Page Updater"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body {
+            width: 300px;
+            padding: 20px;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .header h1 {
+            margin: 0 0 5px 0;
+            font-size: 18px;
+            color: #333;
+        }
+        
+        .header p {
+            margin: 0;
+            font-size: 12px;
+            color: #666;
+        }
+        
+        .status {
+            background: #f5f5f5;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .status.enabled {
+            background: #e8f5e8;
+            border: 1px solid #4caf50;
+        }
+        
+        .status.disabled {
+            background: #ffeaa7;
+            border: 1px solid #fdcb6e;
+        }
+        
+        .status-text {
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+        
+        .status-description {
+            font-size: 12px;
+            color: #666;
+        }
+        
+        .toggle-container {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .toggle-button {
+            background: #4caf50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background 0.3s;
+        }
+        
+        .toggle-button:hover {
+            background: #45a049;
+        }
+        
+        .toggle-button.disabled {
+            background: #ff6b6b;
+        }
+        
+        .toggle-button.disabled:hover {
+            background: #ee5a52;
+        }
+        
+        .info {
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+            line-height: 1.4;
+        }
+        
+        .domain-info {
+            background: #e3f2fd;
+            border: 1px solid #2196f3;
+            border-radius: 5px;
+            padding: 10px;
+            margin-top: 15px;
+            font-size: 11px;
+        }
+        
+        .domain-info strong {
+            color: #1976d2;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Page Updater</h1>
+        <p>Text & URL Replacement Tool</p>
+    </div>
+    
+    <div class="status" id="status">
+        <div class="status-text" id="statusText">Checking status...</div>
+        <div class="status-description" id="statusDescription"></div>
+    </div>
+    
+    <div class="toggle-container">
+        <button class="toggle-button" id="toggleButton">Loading...</button>
+    </div>
+    
+    <div class="info">
+        This extension replaces "2763" with "2762" in page content and URLs.
+    </div>
+    
+    <div class="domain-info">
+        <strong>Active on:</strong> 2763pages.on.websim.com
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
